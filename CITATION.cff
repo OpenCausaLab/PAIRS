@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use PAIRS or its released checkpoints in your research, please cite the paper below."
+title: "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Hanrui
+  - family-names: Yu
+    given-names: Zongji
+  - family-names: Peng
+    given-names: Bo
+  - family-names: Shang
+    given-names: Yingjun
+  - family-names: Liu
+    given-names: Run
+  - family-names: Gong
+    given-names: Chen
+  - family-names: Lu
+    given-names: Chaochao
+version: 1.0.0
+date-released: 2026-12-10
+repository-code: "https://github.com/OpenCausaLab/PAIRS"
+license: MIT

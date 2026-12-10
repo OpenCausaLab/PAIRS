@@ -1,0 +1,76 @@
+{
+  "task": "button-press-v2",
+  "n_episodes": 20,
+  "aggregated": {
+    "pairs_eq12_v2": {
+      "nominal": {
+        "n_seeds": 3,
+        "n_episodes_per_seed": 20,
+        "mean_terminal_pct": 95.0,
+        "std_terminal_pct": 0.0,
+        "mean_ever_pct": 95.0,
+        "per_seed_terminal_pct": [
+          95.0,
+          95.0,
+          95.0
+        ]
+      },
+      "shifted": {
+        "n_seeds": 3,
+        "n_episodes_per_seed": 20,
+        "mean_terminal_pct": 56.67,
+        "std_terminal_pct": 2.36,
+        "mean_ever_pct": 65.0,
+        "per_seed_terminal_pct": [
+          60.0,
+          55.0,
+          55.0
+        ]
+      }
+    }
+  },
+  "per_run": {
+    "pairs_eq12_v2_seed0": {
+      "method": "pairs_eq12_v2",
+      "seed": 0,
+      "nominal": {
+        "n": 20,
+        "success_terminal_pct": 95.0,
+        "success_ever_pct": 95.0
+      },
+      "shifted": {
+        "n": 20,
+        "success_terminal_pct": 60.0,
+        "success_ever_pct": 65.0
+      }
+    },
+    "pairs_eq12_v2_seed1": {
+      "method": "pairs_eq12_v2",
+      "seed": 1,
+      "nominal": {
+        "n": 20,
+        "success_terminal_pct": 95.0,
+        "success_ever_pct": 95.0
+      },
+      "shifted": {
+        "n": 20,
+        "success_terminal_pct": 55.0,
+        "success_ever_pct": 65.0
+      }
+    },
+    "pairs_eq12_v2_seed2": {
+      "method": "pairs_eq12_v2",
+      "seed": 2,
+      "nominal": {
+        "n": 20,
+        "success_terminal_pct": 95.0,
+        "success_ever_pct": 95.0
+      },
+      "shifted": {
+        "n": 20,
+        "success_terminal_pct": 55.0,
+        "success_ever_pct": 65.0
+      }
+    }
+  }
+}

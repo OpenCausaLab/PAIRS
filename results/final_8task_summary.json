@@ -1,0 +1,341 @@
+{
+  "variant": "pairs_eq12_v2",
+  "tasks": {
+    "pusht": {
+      "shifted_mean": 66.67,
+      "shifted_std": 4.99,
+      "shifted_per_seed": [
+        60.0,
+        68.0,
+        72.0
+      ],
+      "nominal_mean": 69.33,
+      "nominal_std": 0.94,
+      "nominal_per_seed": [
+        70.0,
+        70.0,
+        68.0
+      ],
+      "auroc_cal_mean": 0.9616,
+      "auroc_cal_per_seed": [
+        0.9674,
+        0.9566,
+        0.9609
+      ],
+      "taus": [
+        0.65,
+        0.5,
+        0.35
+      ],
+      "kappa_mean": 1.0,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 86,
+          "harmed_cnt": 1,
+          "total_cnt": 150,
+          "rescued_pct": 57.33,
+          "harmed_pct": 0.67,
+          "net_pct": 56.67
+        },
+        "nominal": {
+          "rescued_cnt": 0,
+          "harmed_cnt": 7,
+          "total_cnt": 150,
+          "rescued_pct": 0.0,
+          "harmed_pct": 4.67,
+          "net_pct": -4.67
+        }
+      }
+    },
+    "PushCube": {
+      "shifted_mean": 93.33,
+      "shifted_std": 0.0,
+      "shifted_per_seed": [
+        93.33,
+        93.33,
+        93.33
+      ],
+      "nominal_mean": 93.33,
+      "nominal_std": 0.0,
+      "nominal_per_seed": [
+        93.33,
+        93.33,
+        93.33
+      ],
+      "auroc_cal_mean": 0.4913,
+      "auroc_cal_per_seed": [
+        0.5,
+        0.4809,
+        0.4931
+      ],
+      "taus": [
+        1.01,
+        1.01,
+        1.01
+      ],
+      "kappa_mean": 2.633,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 0,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 0.0,
+          "harmed_pct": 0.0,
+          "net_pct": 0.0
+        },
+        "nominal": {
+          "rescued_cnt": 0,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 0.0,
+          "harmed_pct": 0.0,
+          "net_pct": 0.0
+        }
+      }
+    },
+    "Door": {
+      "shifted_mean": 90.0,
+      "shifted_std": 0.0,
+      "shifted_per_seed": [
+        90.0,
+        90.0,
+        90.0
+      ],
+      "nominal_mean": 85.0,
+      "nominal_std": 0.0,
+      "nominal_per_seed": [
+        85.0,
+        85.0,
+        85.0
+      ],
+      "auroc_cal_mean": 0.2732,
+      "auroc_cal_per_seed": [
+        0.2487,
+        0.1884,
+        0.3824
+      ],
+      "taus": [
+        1.01,
+        1.01,
+        1.01
+      ],
+      "kappa_mean": 1.497,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 0,
+          "harmed_cnt": 0,
+          "total_cnt": 60,
+          "rescued_pct": 0.0,
+          "harmed_pct": 0.0,
+          "net_pct": 0.0
+        },
+        "nominal": {
+          "rescued_cnt": 0,
+          "harmed_cnt": 0,
+          "total_cnt": 60,
+          "rescued_pct": 0.0,
+          "harmed_pct": 0.0,
+          "net_pct": 0.0
+        }
+      }
+    },
+    "drawer-open-v2": {
+      "shifted_mean": 80.0,
+      "shifted_std": 10.8,
+      "shifted_per_seed": [
+        65.0,
+        85.0,
+        90.0
+      ],
+      "nominal_mean": 63.33,
+      "nominal_std": 4.71,
+      "nominal_per_seed": [
+        70.0,
+        60.0,
+        60.0
+      ],
+      "auroc_cal_mean": 0.875,
+      "auroc_cal_per_seed": [
+        0.875,
+        0.8438,
+        0.9062
+      ],
+      "taus": [
+        0.3,
+        0.25,
+        0.15
+      ],
+      "kappa_mean": 1.367,
+      "rescue_harm": {}
+    },
+    "button-press-v2": {
+      "shifted_mean": 56.67,
+      "shifted_std": 2.36,
+      "shifted_per_seed": [
+        60.0,
+        55.0,
+        55.0
+      ],
+      "nominal_mean": 95.0,
+      "nominal_std": 0.0,
+      "nominal_per_seed": [
+        95.0,
+        95.0,
+        95.0
+      ],
+      "auroc_cal_mean": 0.9531,
+      "auroc_cal_per_seed": [
+        0.9531,
+        0.9531,
+        0.9531
+      ],
+      "taus": [
+        0.6,
+        0.55,
+        0.55
+      ],
+      "kappa_mean": 1.022,
+      "rescue_harm": {}
+    },
+    "reacher": {
+      "shifted_mean": 32.22,
+      "shifted_std": 7.85,
+      "shifted_per_seed": [
+        26.67,
+        43.33,
+        26.67
+      ],
+      "nominal_mean": 74.44,
+      "nominal_std": 1.57,
+      "nominal_per_seed": [
+        73.33,
+        76.67,
+        73.33
+      ],
+      "auroc_cal_mean": 0.7198,
+      "auroc_cal_per_seed": [
+        0.7218,
+        0.7322,
+        0.7053
+      ],
+      "taus": [
+        1.01,
+        0.7,
+        0.8
+      ],
+      "kappa_mean": 1.0,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 6,
+          "harmed_cnt": 1,
+          "total_cnt": 90,
+          "rescued_pct": 6.67,
+          "harmed_pct": 1.11,
+          "net_pct": 5.56
+        },
+        "nominal": {
+          "rescued_cnt": 1,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 1.11,
+          "harmed_pct": 0.0,
+          "net_pct": 1.11
+        }
+      }
+    },
+    "tworoom": {
+      "shifted_mean": 65.56,
+      "shifted_std": 1.57,
+      "shifted_per_seed": [
+        66.67,
+        66.67,
+        63.33
+      ],
+      "nominal_mean": 72.22,
+      "nominal_std": 1.57,
+      "nominal_per_seed": [
+        73.33,
+        73.33,
+        70.0
+      ],
+      "auroc_cal_mean": 0.7077,
+      "auroc_cal_per_seed": [
+        0.5,
+        0.7886,
+        0.8346
+      ],
+      "taus": [
+        0.15,
+        0.8,
+        0.9
+      ],
+      "kappa_mean": 1.0,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 17,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 18.89,
+          "harmed_pct": 0.0,
+          "net_pct": 18.89
+        },
+        "nominal": {
+          "rescued_cnt": 2,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 2.22,
+          "harmed_pct": 0.0,
+          "net_pct": 2.22
+        }
+      }
+    },
+    "cube": {
+      "shifted_mean": 72.22,
+      "shifted_std": 3.14,
+      "shifted_per_seed": [
+        70.0,
+        76.67,
+        70.0
+      ],
+      "nominal_mean": 73.33,
+      "nominal_std": 2.72,
+      "nominal_per_seed": [
+        73.33,
+        76.67,
+        70.0
+      ],
+      "auroc_cal_mean": 0.5541,
+      "auroc_cal_per_seed": [
+        0.5595,
+        0.5399,
+        0.5629
+      ],
+      "taus": [
+        0.7,
+        0.8,
+        0.2
+      ],
+      "kappa_mean": 1.113,
+      "rescue_harm": {
+        "shifted": {
+          "rescued_cnt": 5,
+          "harmed_cnt": 0,
+          "total_cnt": 90,
+          "rescued_pct": 5.56,
+          "harmed_pct": 0.0,
+          "net_pct": 5.56
+        },
+        "nominal": {
+          "rescued_cnt": 1,
+          "harmed_cnt": 1,
+          "total_cnt": 90,
+          "rescued_pct": 1.11,
+          "harmed_pct": 1.11,
+          "net_pct": 0.0
+        }
+      }
+    }
+  },
+  "avg_shifted": 69.58,
+  "avg_nominal": 78.25
+}
