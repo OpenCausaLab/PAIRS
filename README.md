@@ -153,17 +153,15 @@ python scripts/train.py \
 ## Qualitative Rollouts & Cross-Planner Transfer
 
 ![Closed-Loop Rollouts under Dynamics Shifts](assets/task_rollouts_main.png)
-*Qualitative closed-loop rollouts from matched initial states comparing Frozen / LE-WM, AdaJEPA, Do-JEPA-P, and PAIRS on PushT, PushCube, and Door, with headers showing the dynamics shift and learned PAIRS inverse correction.*
+*Qualitative closed-loop rollouts from identical initial states comparing Frozen / LE-WM, RWR, Best-of-N BC, and PAIRS (`EQ12-v2`) on PushT, Drawer Open, and Button Press, with headers showing the dynamics shift and learned PAIRS inverse correction.*
 
 **Companion Rollout Videos (Browser Playback on Hugging Face):**
 [PushT](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/01_PushT.mp4) ·
-[PushCube](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/02_PushCube.mp4) ·
-[Door](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/03_Door.mp4) ·
-[Drawer](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/04_Drawer.mp4) ·
-[Button](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/05_Button.mp4) ·
-[Reacher](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/06_Reacher.mp4) ·
-[TwoRoom](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/07_TwoRoom.mp4) ·
-[OGBench Cube](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/08_OGBench_Cube.mp4)
+[Drawer Open](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/02_Drawer_Open.mp4) ·
+[Button Press](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/03_Button_Press.mp4) ·
+[Reacher](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/04_Reacher.mp4) ·
+[TwoRoom](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/05_TwoRoom.mp4) ·
+[OGBench Cube](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/06_OGBench_Cube.mp4)
 
 ### Zero-Shot Cross-Planner Transfer (LE-WM $\to$ C-JEPA)
 
