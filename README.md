@@ -73,7 +73,7 @@ All 24 pretrained checkpoints are hosted in both this repository (`checkpoints/`
   <img src="assets/severe_shifts_summary.png" width="49%" alt="Severe Shifts and 8-Task Averages" />
 </p>
 
-*Left: adaptation–preservation Pareto frontier on PushT ($\times 0.5$ attenuation), where PAIRS sits alone in the high-recovery, low-forgetting region without hidden regime labels. Right: performance on the hardest attenuation/rotation shifts alongside overall eight-task shifted and nominal averages.*
+*Left: adaptation–preservation Pareto frontier on PushT ($\times 0.5$ attenuation), where PAIRS sits alone in the high-recovery, low-forgetting region without hidden regime labels. Right: performance on the hardest attenuation/rotation shifts and overall eight-task averages, with green double-headed arrows highlighting PAIRS's margin over the strongest adapted baseline.*
 
 ## Installation
 
@@ -153,10 +153,20 @@ python scripts/train.py \
 ## Diagnostic Analysis & Visualization
 
 ![Causal Mechanism Diagnostics](assets/causal_mechanism_diagnostics.png)
-*Diagnostic analysis of counterfactual pairing and zero-label gating: **(a)** shifted outcome variance decomposition into initial-state vs. action-induced components; **(b)** zero-label gate ROC-AUC separating nominal from shifted contexts; **(c)** matched-seed outcome flips on shifted PushT, showing `+57.3%` rescued failures against only `-0.7%` (`1/150`) harmed successes.*
+*Diagnostic analysis of counterfactual pairing, zero-label gating, and physical inversion: **(a)** shifted outcome variance decomposed into initial-state vs. action-induced components; **(b)** zero-label gate ROC-AUC separating nominal from shifted contexts relative to chance (`0.50`); **(c)** learned $\mathrm{Sim}(d_a)$ physical inversion on PushT (`×2.03 → 1.01×`) and Button (`−30.1° → −0.1°`) without dynamics labels.*
 
 ![Closed-Loop Rollouts under Dynamics Shifts](assets/task_rollouts_main.png)
 *Qualitative closed-loop rollouts from matched initial states comparing Frozen / LE-WM, AdaJEPA, Do-JEPA-P, and PAIRS on PushT, PushCube, and Door.*
+
+**Companion Rollout Videos (Browser Playback on Hugging Face):**
+[PushT](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/01_PushT.mp4) ·
+[PushCube](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/02_PushCube.mp4) ·
+[Door](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/03_Door.mp4) ·
+[Drawer](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/04_Drawer.mp4) ·
+[Button](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/05_Button.mp4) ·
+[Reacher](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/06_Reacher.mp4) ·
+[TwoRoom](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/07_TwoRoom.mp4) ·
+[OGBench Cube](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/08_OGBench_Cube.mp4)
 
 ### Zero-Shot Cross-Planner Transfer (LE-WM $\to$ C-JEPA)
 
