@@ -150,16 +150,10 @@ python scripts/train.py \
   --out-dir outputs/checkpoints
 ```
 
-## Diagnostic Analysis & Visualization
-
-<p align="center">
-  <img src="assets/causal_mechanism_diagnostics.png" width="52%" alt="Recovered Dynamics Shift Without Labels" />
-</p>
-
-*Learned action-adapter corrections without dynamics labels: **(a)** on PushT ($0.5\times$ scale attenuation), PAIRS recovers a `×2.03` scale inverse (`1.01×` effective scale); **(b)** on Button ($+30^\circ$ rotation), PAIRS recovers a `−30.1°` rotation inverse (`−0.1°` effective orientation).*
+## Qualitative Rollouts & Cross-Planner Transfer
 
 ![Closed-Loop Rollouts under Dynamics Shifts](assets/task_rollouts_main.png)
-*Qualitative closed-loop rollouts from matched initial states comparing Frozen / LE-WM, AdaJEPA, Do-JEPA-P, and PAIRS on PushT, PushCube, and Door.*
+*Qualitative closed-loop rollouts from matched initial states comparing Frozen / LE-WM, AdaJEPA, Do-JEPA-P, and PAIRS on PushT, PushCube, and Door, with headers showing the dynamics shift and learned PAIRS inverse correction.*
 
 **Companion Rollout Videos (Browser Playback on Hugging Face):**
 [PushT](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/01_PushT.mp4) ·
