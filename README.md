@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 
-Official implementation and pretrained adapter checkpoints for **PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution**.
+Official implementation and pretrained action-adapter checkpoints for **PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution** — supporting frozen JEPA world-model planners including **LE-WM** and **C-JEPA** with zero-shot cross-planner transfer.
 
 **Authors:** Hanrui Xu, Zongji Yu, Bo Peng, Yingjun Shang, Run Liu, Chen Gong, Chaochao Lu
 
