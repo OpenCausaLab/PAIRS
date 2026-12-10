@@ -152,8 +152,11 @@ python scripts/train.py \
 
 ## Diagnostic Analysis & Visualization
 
-![Causal Mechanism Diagnostics](assets/causal_mechanism_diagnostics.png)
-*Diagnostic analysis of counterfactual pairing, zero-label gating, and physical inversion: **(a)** shifted outcome variance decomposed into initial-state vs. action-induced components; **(b)** zero-label gate ROC-AUC separating nominal from shifted contexts relative to chance (`0.50`); **(c)** learned $\mathrm{Sim}(d_a)$ physical inversion on PushT (`×2.03 → 1.01×`) and Button (`−30.1° → −0.1°`) without dynamics labels.*
+<p align="center">
+  <img src="assets/causal_mechanism_diagnostics.png" width="52%" alt="Recovered Dynamics Shift Without Labels" />
+</p>
+
+*Learned action-adapter corrections without dynamics labels: **(a)** on PushT ($0.5\times$ scale attenuation), PAIRS recovers a `×2.03` scale inverse (`1.01×` effective scale); **(b)** on Button ($+30^\circ$ rotation), PAIRS recovers a `−30.1°` rotation inverse (`−0.1°` effective orientation).*
 
 ![Closed-Loop Rollouts under Dynamics Shifts](assets/task_rollouts_main.png)
 *Qualitative closed-loop rollouts from matched initial states comparing Frozen / LE-WM, AdaJEPA, Do-JEPA-P, and PAIRS on PushT, PushCube, and Door.*
