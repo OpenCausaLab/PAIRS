@@ -153,7 +153,7 @@ python scripts/train.py \
 ## Qualitative Rollouts & Cross-Planner Transfer
 
 ![Closed-Loop Rollouts under Dynamics Shifts](assets/task_rollouts_main.png)
-*Qualitative closed-loop 8-frame filmstrips from identical initial states comparing the strongest adapted baseline (Best-of-N BC) against PAIRS (`EQ12-v2`) on PushT, Drawer Open, and Button Press; Frozen / LE-WM and RWR also fail on the same episodes (see companion videos below).*
+*Qualitative closed-loop rollouts from identical initial states comparing Frozen / LE-WM, RWR, Best-of-N BC, and PAIRS (`EQ12-v2`) on PushT, Drawer Open, and Button Press, with headers showing the dynamics shift and learned PAIRS inverse correction.*
 
 **Companion Rollout Videos (Browser Playback on Hugging Face):**
 [PushT](https://huggingface.co/OpenCausaLab/PAIRS/blob/main/videos/01_PushT.mp4) ·
