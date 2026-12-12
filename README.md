@@ -1,5 +1,6 @@
 # PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06903-b31b1b.svg)](https://arxiv.org/abs/2612.06903)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Pretrained%20Checkpoints-yellow)](https://huggingface.co/OpenCausaLab/PAIRS)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
@@ -203,9 +204,14 @@ If you find PAIRS helpful in your research, please cite:
 
 ```bibtex
 @article{xu2026pairs,
-  title   = {PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution},
-  author  = {Xu, Hanrui and Yu, Zongji and Peng, Bo and Shang, Yingjun and Liu, Run and Gong, Chen and Lu, Chaochao},
-  year    = {2026}
+  title         = {PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution},
+  author        = {Xu, Hanrui and Yu, Zongji and Peng, Bo and Shang, Yingjun and Liu, Run and Gong, Chen and Lu, Chaochao},
+  journal       = {arXiv preprint arXiv:2612.06903},
+  year          = {2026},
+  eprint        = {2612.06903},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.06903}
 }
 ```
 
